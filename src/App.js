@@ -1,26 +1,39 @@
-import logo from './logo.svg';
-import './App.css';
+import { BrowserRouter as Router, Routes, Route , Link } from 'react-router-dom';
+import Home from './pages/Home';
+import Favorites from './pages/Favorites';
+import JobDetails from './pages/JobDetails';
+import AdminDashBoard from './pages/AdminDashBoard';
+import { useAuth } from './context/AuthContext';
+
+function LoginButton(){
+   const { login } = useAuth();
+
+   const handleLogin = () => {
+    login({ name: 'Samuel', role: 'admin' });
+   };
+    return  <button onClick={handleLogin}>Login as Admin</button>
+  
+ 
+}
+
 
 function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-          thh
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+  return(
+    <Router>
+      <nav>
+        <Link to="/">Home</Link>
+        <Link to="/favorites">Favorites</Link>
+        <Link to="/admin">Admin Dashboard</Link>
+        <LoginButton />
+      </nav>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/favorites" element={<Favorites />} />
+        <Route path="/job/:id" element={<JobDetails />} />
+        <Route path="/admin" element={<AdminDashBoard />} />
+      </Routes>
+    </Router>
+  ) 
 }
 
 export default App;

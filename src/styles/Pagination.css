@@ -1,0 +1,33 @@
+.Pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.Pagination button {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.Pagination button:hover:not(:disabled) {
+    background-color: #0056b3;
+}
+
+.Pagination button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.Pagination span {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #333;
+}

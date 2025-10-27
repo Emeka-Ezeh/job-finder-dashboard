@@ -1,0 +1,76 @@
+.job-card {
+    background-color:#ffffff;
+    border: 1px solid #ddd;
+    padding: 1.2rem;
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: box-shadow 0.2s ease;
+}
+
+.job-card:hover  {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.company-logo-small{
+    max-width: 80px;
+    max-height: 40px;
+    object-fit: contain;
+    margin-bottom: 0.5rem;
+}
+
+.job-card h3{
+    margin: 0.5rem 0;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.job-card p {
+    margin: 0.3rem 0;
+    color: #555;
+}
+
+.salary{
+    font-weight: bold;
+    color: #007bff;
+}
+
+.posted-date {
+    font-size: 0.9rem;
+    color: #888;
+}
+
+.job-card-actions{
+    margin-top: 1rem;
+    display: flex;
+    gap: 0.8rem;
+}
+
+.view-details-btn,
+.save-btn {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+}
+
+.view-details-btn {
+    background-color:#007bff;
+    color: #fff;
+
+}
+
+.view-details-btn:hover {
+    background-color:#0056b3;
+}
+
+.save-btn {
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+.save-btn:hover {
+    background-color: #e0e0e0;
+}
